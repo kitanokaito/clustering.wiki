@@ -38,7 +38,7 @@ EFCMA
 <pre>g++ -o efcma_E100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 efcm.cxx efcma.cxx hcm.cxx matrix.cxx vector.cxx efcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 クラスタ中心の真値
-<pre>g++ -o efcma_E100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 efcm.cxx efcma.cxx hcm.cxx matrix.cxx vector.cxx efcma_main_2d-Gaussian-2clusters.cxx</pre>
+<pre>g++ -o efcma_E100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 efcm.cxx efcma.cxx hcm.cxx matrix.cxx vector.cxx sinti_efcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 <pre>./efcma_E100000</pre>
 
@@ -63,7 +63,7 @@ QFCMA
 <pre>g++ -o qfcma_E1.01_L2 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx qfcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 クラスタ中心の真値
-<pre>g++ -o qfcma_E1.01_L2 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx qfcma_main_2d-Gaussian-2clusters.cxx</pre>
+<pre>g++ -o qfcma_E1.01_L2 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx sinti_qfcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 <pre>./qfcma_E1.01_L2</pre>
 
@@ -71,7 +71,7 @@ QFCMA
 <pre>g++ -o qfcma_E1.01_L100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx qfcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 クラスタ中心の真値
-<pre>g++ -o qfcma_E1.01_L100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx qfcma_main_2d-Gaussian-2clusters.cxx</pre>
+<pre>g++ -o qfcma_E1.01_L100000 -DCLASSIFICATION_FUNCTION -DCHECK_ANSWER -std=c++11 sfcm.cxx sfcma.cxx efcm.cxx efcma.cxx qfcma.cxx hcm.cxx matrix.cxx vector.cxx sinti_qfcma_main_2d-Gaussian-2clusters.cxx</pre>
 
 <pre>./qfcma_E1.01_L2</pre>
 
